@@ -1,0 +1,19 @@
+{
+  "split": "scaffold",
+  "seed": 42,
+  "hidden_dim": 128,
+  "num_layers": 3,
+  "dropout": 0.1,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "pooling": "mean",
+  "best_epoch": 150,
+  "val_mae": 0.8115694124215669,
+  "val_rmse": 1.2365585017847105,
+  "val_r2": 0.7836262691634979,
+  "test_mae": 1.1946622659826585,
+  "test_rmse": 1.7320071689946306,
+  "test_r2": 0.6773522568706639,
+  "checkpoint_path": "outputs/gnn/checkpoints/best_gine_scaffold_seed42_run007_hd128_layers3_drop0.1_lr0.001_poolmean.pt"
+}

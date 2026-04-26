@@ -1,0 +1,30 @@
+data:
+  split: random
+  train_csv: data/splits/random/random_train.csv
+  val_csv: data/splits/random/random_val.csv
+  test_csv: data/splits/random/random_test.csv
+
+model:
+  model_type: GINE
+  hidden_dim: 128
+  num_layers: 3
+  dropout: 0.1
+  pooling: mean
+  use_batch_norm: true
+  use_residual: false
+  use_chirality: false
+  use_bond_stereo: false
+
+training:
+  seed: 42
+  batch_size: 32
+  epochs: 300
+  patience: 40
+  lr: 0.001
+  weight_decay: 0.0001
+  optimizer: AdamW
+  loss: MSELoss
+  monitor: val_mae
+
+outputs:
+  root: outputs/gnn

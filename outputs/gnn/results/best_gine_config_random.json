@@ -1,0 +1,19 @@
+{
+  "split": "random",
+  "seed": 42,
+  "hidden_dim": 128,
+  "num_layers": 3,
+  "dropout": 0.1,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "pooling": "mean",
+  "best_epoch": 385,
+  "val_mae": 0.4602102093230873,
+  "val_rmse": 0.684446653485507,
+  "val_r2": 0.9533056602811182,
+  "test_mae": 0.5127507716034003,
+  "test_rmse": 0.8659515912474113,
+  "test_r2": 0.9144019232498559,
+  "checkpoint_path": "outputs/gnn/checkpoints/best_gine_random_seed42_run007_hd128_layers3_drop0.1_lr0.001_poolmean.pt"
+}

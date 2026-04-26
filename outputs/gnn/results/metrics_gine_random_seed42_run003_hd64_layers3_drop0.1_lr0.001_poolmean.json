@@ -1,0 +1,37 @@
+{
+  "split": "random",
+  "seed": 42,
+  "best_epoch": 310,
+  "checkpoint_path": "outputs/gnn/checkpoints/best_gine_random_seed42_run003_hd64_layers3_drop0.1_lr0.001_poolmean.pt",
+  "train_mae": 0.3194512403483951,
+  "train_rmse": 0.4343578657626834,
+  "train_r2": 0.9778675823797036,
+  "val_mae": 0.4949683182636258,
+  "val_rmse": 0.7364652062670897,
+  "val_r2": 0.9459383250044833,
+  "test_mae": 0.5407877767105195,
+  "test_rmse": 0.8121284577543394,
+  "test_r2": 0.9247119176589631,
+  "model": {
+    "model_type": "GINE",
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "dropout": 0.1,
+    "pooling": "mean",
+    "use_batch_norm": true,
+    "use_residual": false,
+    "use_chirality": false,
+    "use_bond_stereo": false
+  },
+  "training": {
+    "seed": 42,
+    "batch_size": 32,
+    "epochs": 500,
+    "patience": 50,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "optimizer": "AdamW",
+    "loss": "MSELoss",
+    "monitor": "val_mae"
+  }
+}
